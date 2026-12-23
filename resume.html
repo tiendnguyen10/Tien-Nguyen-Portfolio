@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Tien Nguyen</title>
+  <meta name="description" content="Skills, tools, experience, education and certifications of Tien Nguyen.">
+  <meta property="og:title" content="Resume | Tien Nguyen">
+  <meta property="og:description" content="Skills, tools, experience, education and certifications of Tien Nguyen.">
+  <link rel="icon" type="image/webp" href="assets/brand/tn-butterfly-logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Copse&family=Gantari:wght@300..700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Tinos:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner" data-page="resume">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header></header>
+
+  <main id="main">
+    <h1 class="visually-hidden">Resume</h1>
+    <div class="wrap">
+      <!-- Download -->
+      <a class="download-button" data-resume-link href="assets/resume/Tien-Nguyen-Resume.pdf" download>Download My Resume (PDF)</a>
+      <hr>
+
+      <!-- Skills & Tools -->
+      <section id="skills">
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <h3 class="section-subtitle">My Skills</h3>
+        <ul class="skill-grid" data-skills></ul>
+
+        <h3 class="lined-title" id="toolbox-title">Tool Box</h3>
+        <div class="toolbox" data-toolbox role="group" aria-labelledby="toolbox-title">
+          <button class="tool-arrow" type="button" aria-label="Previous tools"><svg viewBox="0 0 64 74" aria-hidden="true"><path d="M64 0V74L0 37z"/></svg></button>
+          <div class="tool-track" tabindex="0" role="group" aria-label="Tools carousel"></div>
+          <button class="tool-arrow" type="button" aria-label="Next tools"><svg viewBox="0 0 64 74" aria-hidden="true"><path d="M0 0V74L64 37z"/></svg></button>
+        </div>
+      </section>
+      <hr>
+
+      <!-- Experience -->
+      <section id="experience">
+        <h2 class="section-title">My Experience</h2>
+        <p class="section-intro">A journey of building, leading, and creating meaningful impact by connecting technology, people, and business through empathy and innovation.</p>
+        <div class="experience">
+          <div class="timeline" data-timeline role="tablist" aria-orientation="vertical" aria-label="Career timeline"></div>
+          <article class="xp-card" id="job-panel" role="tabpanel" data-experience></article>
+        </div>
+      </section>
+      <hr>
+
+      <!-- Education -->
+      <section id="education">
+        <h2 class="section-title">My Education</h2>
+        <p class="section-intro">Driven by curiosity, grounded in knowledge, and inspired by the possibilities of continuous learning.</p>
+        <div class="panel education">
+          <div class="degree">
+            <img class="degree-photo" src="assets/photos/graduation.webp" alt="Tien in graduation cap and gown holding a diploma and flowers" width="380" height="487">
+            <div>
+              <header><img src="assets/logos/cu-denver.webp" alt=""><h3>University of Colorado Denver</h3></header>
+              <p>August 2021 — December 2025</p>
+              <p><strong>B.S. in Computer Science</strong><br>Minor in Data Science<br>Minor in Honors &amp; Leadership</p>
+            </div>
+          </div>
+          <h3>What I Studied</h3>
+          <ol class="studies" data-studies></ol>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section id="certifications">
+        <h2 class="lined-title">Certifications</h2>
+        <ul class="certs" data-certifications></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-footer></footer>
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/resume.js"></script>
+</body>
+</html>
