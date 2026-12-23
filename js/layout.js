@@ -7,6 +7,7 @@ const NAV_ITEMS = [
     { label: "Skills & Tools", href: "resume.html#skills" },
     { label: "My Experience", href: "resume.html#experience" },
     { label: "My Education", href: "resume.html#education" },
+    { label: "Download Resume", href: SITE.resumePdf, download: true },
   ] },
   { id: "projects", label: "Projects", href: "projects.html" },
 ];
@@ -34,7 +35,7 @@ function renderHeader() {
     return `<li class="nav-item has-menu${active ? " is-active" : ""}">${link}
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-${id}" aria-label="Show ${label} sections">
         <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button>
-      <ul class="dropdown" id="menu-${id}">${menu.map((m) => `<li><a href="${m.href}">${m.label}</a></li>`).join("")}</ul></li>`;
+      <ul class="dropdown" id="menu-${id}">${menu.map((m) => `<li><a href="${m.href}"${m.download ? " download" : ""}>${m.label}</a></li>`).join("")}</ul></li>`;
   }).join("");
 
   document.querySelector("[data-header]").innerHTML = `
