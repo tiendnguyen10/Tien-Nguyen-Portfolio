@@ -71,7 +71,9 @@ Live address: https://tiendnguyen10.github.io/Tien-Nguyen-Portfolio/
 
 First time only: open **Settings → Pages**, set **Source** to **Deploy from a branch**, choose `main` and `/ (root)`, and save.
 
-To change something later, open the file on GitHub, click the pencil, edit, and choose **Commit changes**. To replace an image or the resume, open its folder and use **Add file → Upload files** with the same file name. The website updates a minute or two after each commit.
+To change something later, open the file on GitHub, click the pencil, edit, and choose **Commit changes**. To replace an image or the resume, open its folder and use **Add file → Upload files** with the same file name. The website updates a minute or two after each commit. Browsers may keep showing an old copy for about 10 minutes.
+
+If you change a file in `js/` or `css/`, also raise the number in `?v=2` (to `?v=3`, and so on) in all six `.html` files. That makes every browser load the new version.
 
 ## Artwork to replace with originals
 
