@@ -157,7 +157,7 @@ hr { border: 0; height: 5px; background: var(--ivory); margin: 4rem 0; }
 .about strong { color: var(--pink); font-weight: 650; }
 
 /* ---------- 7. Resume ---------- */
-.download-button { display: grid; place-items: center; width: min(57rem, 100%); min-height: 5.9rem; margin: 4.2rem auto 0; background: var(--pink); color: #000; font-weight: 700; text-decoration: none; transition: background .2s, transform .2s; }
+.download-button { display: grid; place-items: center; width: min(57rem, 100%); min-height: 5.9rem; margin: 4.2rem auto 0; scroll-margin-top: 10rem; background: var(--pink); color: #000; font-weight: 700; text-decoration: none; transition: background .2s, transform .2s; }
 .download-button:hover { background: #ffc2c2; transform: translateY(-2px); }
 
 /* Skills */
